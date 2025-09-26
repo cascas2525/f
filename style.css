@@ -275,12 +275,13 @@ header {
 }
 
 /* Responsive */
-@media (max-width: 768px) {
-  .banner h1 {
-    font-size: 2.2rem;
-  }
+@media(max-width: 768px) {
+      .content h1 {
+        font-size: 48px;
+      }
+      nav {
+        padding: 10px 5%;
+      }
+    }
 
-  .banner p {
-    font-size: 1rem;
-  }
-}
+
